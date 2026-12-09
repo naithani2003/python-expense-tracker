@@ -15,8 +15,6 @@ __pycache__/
 .coverage
 htmlcov/
 
-# IDE settings
-.vscode/
 
 # Operating system files
 .DS_Store
